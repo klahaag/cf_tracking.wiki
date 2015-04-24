@@ -18,6 +18,11 @@ Prepend:  `H:\opencv_3_0_rc1\opencv\build\x64\vc12\bin;` and click `ok`.
 
 ### Cmake
 * Download cmake Windows Installer from http://www.cmake.org/
-* Execute it. Install it anywhere on your system. Use default options for the rest of the dialogs.
+* Execute it. Install it anywhere on your system. Use default options for the rest of the dialogues.
+
+### Visual Studio 2013
+* If you don't have Visual Studio: Microsoft provides a free version (Read the license terms and ensure
+that these apply to you!):  https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx
+* Install it anywhere on your system.
 
 ## Linux Build
