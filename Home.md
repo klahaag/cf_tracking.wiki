@@ -26,5 +26,5 @@ that these apply to you!):  https://www.visualstudio.com/en-us/products/visual-s
 * Install it anywhere on your system.
 
 ## Download and build the project
-* Download https://github.com/klahaag/cf_tracking/archive/master.zip to `H:\cf_tracking`
+* Download https://github.com/klahaag/cf_tracking/archive/master.zip to `H:\`
 ## Linux Build
