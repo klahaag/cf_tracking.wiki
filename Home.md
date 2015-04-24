@@ -21,8 +21,7 @@ Prepend:  `H:\opencv_3_0_rc1\opencv\build\x64\vc12\bin;` and click `ok`.
 * Execute it. Install it anywhere on your system. Use default options for the rest of the dialogues.
 
 ### Visual Studio 2013
-* If you don't have Visual Studio: Microsoft provides a free version (Read the license terms and ensure
-that these apply to you!):  https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx
+* If you don't have Visual Studio: Microsoft provides a free version for individual developers (Read the license terms and ensure that these apply to you!):  https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx
 * Install it anywhere on your system.
 
 ## Download and build the project
