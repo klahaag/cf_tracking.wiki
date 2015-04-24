@@ -32,6 +32,8 @@ that these apply to you!):  https://www.visualstudio.com/en-us/products/visual-s
 The directory `H:\cf_tracking-master` should look like this:
 ![](https://dl.dropboxusercontent.com/s/mrlndylv0ktafbs/folders.png)
 
-* Run `cmake-gui`
+* Run `cmake-gui`.
+* Enter the src and binary folder as in the image in the cmake gui:
+![](hhttps://dl.dropboxusercontent/s/siqasjacpqmib4x/cmake.png)
  
 ## Linux Build
