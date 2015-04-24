@@ -36,7 +36,7 @@ The directory `H:\cf_tracking-master` should look like this:
 ![](https://dl.dropboxusercontent/s/siqasjacpqmib4x/cmake.png)
 * Click on configure. A popup will open:
 Select `Visual Studio 12 2013 Win64` from the generator dropdown. 
-![](https://dl.dropboxusercontent.coms/c8rnb78621ga07n/cmake2.png)
+![](https://dl.dropboxusercontent.com/s/mrlndylv0ktafbs/folders.png)
 * Click on Finish.
 * You will see a couple of messages in the cmake-gui.
 * Click above the messages on `Generate`. This will create a `CfTracking.sln` Visual Studio solution file in the folder `H:\cf_tracking-master\build\`.
