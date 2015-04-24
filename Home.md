@@ -25,4 +25,6 @@ Prepend:  `H:\opencv_3_0_rc1\opencv\build\x64\vc12\bin;` and click `ok`.
 that these apply to you!):  https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx
 * Install it anywhere on your system.
 
+## Download and build the project
+* The folder 
 ## Linux Build
