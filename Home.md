@@ -28,5 +28,10 @@ that these apply to you!):  https://www.visualstudio.com/en-us/products/visual-s
 ## Download and build the project
 * Download https://github.com/klahaag/cf_tracking/archive/master.zip to `H:\`
 * Extract the zip files to `H:\cf_tracking-master`
+* Create the directory `H:\cf_tracking-master\build`
+The directory `H:\cf_tracking-master` should look like this:
+![](https://dl.dropboxusercontent.com/s/mrlndylv0ktafbs/folders.png)
+
+* Run `cmake-gui`
  
 ## Linux Build
