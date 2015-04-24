@@ -34,6 +34,16 @@ The directory `H:\cf_tracking-master` should look like this:
 
 * Run `cmake-gui`.
 * Enter the src and binary folder as in the image in the cmake gui:
-![](hhttps://dl.dropboxusercontent/s/siqasjacpqmib4x/cmake.png)
- 
+![](https://dl.dropboxusercontent/s/siqasjacpqmib4x/cmake.png)
+* Click on configure. A popup will open:
+Select `Visual Studio 12 2013 Win64` from the generator dropdown. 
+![](https://dl.dropboxusercontent/s/c8rnb78621ga07n/cmake2.png)
+* Click on Finish.
+* You will see a couple of messages in the cmake-gui.
+* Click above the messages on `Generate`. This will create a `CfTracking.sln` Visual Studio solution file in the folder `H:\cf_tracking-master\build\`.
+* Open `CfTracking.sln` in Visual Studio.
+* Select `Release` and build.
+* The trackers are now located in `H:\cf_tracking-master\build\Release`.
+* Execute `DSSTcpp` or `KCFcpp`.
+
 ## Linux Build
