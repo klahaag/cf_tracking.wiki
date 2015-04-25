@@ -45,4 +45,10 @@ Select `Visual Studio 12 2013 Win64` from the generator dropdown.
 * The trackers are now located in `H:\cf_tracking-master\build\Release`.
 * Execute `DSSTcpp` or `KCFcpp`.
 
-## Linux Build
+## Ubuntu 14.04 Build
+* `sudo apt-get install build-essential cmake git`
+* `mkdir trackers && cd trackers`
+* `git clone https://github.com/klahaag/cf_tracking.git`
+* `cd -p cf_tracking/build`
+* `cd cf_tracking/build`
+* TODO use ROS opencv 3 release
