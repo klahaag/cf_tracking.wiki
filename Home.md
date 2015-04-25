@@ -32,7 +32,7 @@ The directory `H:\cf_tracking-master` should look like this:
 ![](https://dl.dropboxusercontent.com/s/mrlndylv0ktafbs/folders.png)
 
 * Run `cmake-gui`.
-* Enter the src and binary folder as in the image in the cmake gui:
+* Enter the src and build folder in the cmake gui like it is shown in the screenshot:
 ![](https://dl.dropboxusercontent.com/s/siqasjacpqmib4x/cmake.png)
 * Click on configure. A popup will open:
 Select `Visual Studio 12 2013 Win64` from the generator dropdown. 
