@@ -46,7 +46,18 @@ Select `Visual Studio 12 2013 Win64` from the generator dropdown.
 * Execute `DSSTcpp` or `KCFcpp`.
 
 ## Ubuntu 14.04 Build
-* `sudo apt-get install build-essential cmake git`
+### Install OpenCV 3.0
+Guide taken from http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html:
+* `sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev`
+* `git clone https://github.com/Itseez/opencv.git`
+* `cd opencv`
+* `git checkout tags/3.0.0-rc1`
+* `mkdir build && cd build`
+* `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ../`
+* `make -j 8`
+* `make install`
+
+### Download and and build trackers
 * `mkdir trackers && cd trackers`
 * `git clone https://github.com/klahaag/cf_tracking.git`
 * `cd -p cf_tracking/build`
