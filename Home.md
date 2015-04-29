@@ -62,4 +62,5 @@ Guide based on http://docs.opencv.org/doc/tutorials/introduction/linux_install/l
 * `git clone https://github.com/klahaag/cf_tracking.git`
 * `mkdir -p cf_tracking/build`
 * `cd cf_tracking/build`
-* TODO use ROS opencv 3 release
+* `cmake ../`
+* `make -j 8`
