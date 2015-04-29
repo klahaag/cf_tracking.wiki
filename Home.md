@@ -47,7 +47,7 @@ Select `Visual Studio 12 2013 Win64` from the generator dropdown.
 
 ## Ubuntu 14.04 Build
 ### Install OpenCV 3.0
-Guide taken from http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html:
+Guide based on http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html:
 * `sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev`
 * `git clone https://github.com/Itseez/opencv.git`
 * `cd opencv`
