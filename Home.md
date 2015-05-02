@@ -1,4 +1,7 @@
 # Build Tutorial
+[Windows 7](#windows-7-build)
+[Ubuntu 14.04/15.04]
+
 ## Windows 7 Build
 Simple steps to run the trackers on Windows 7 using Visual Studio 2013, cmake and OpenCV 3.0. It is assumed that a 64bit Windows is installed. If you use a 32bit Windows, update to 64bit.
 
@@ -45,7 +48,7 @@ Select `Visual Studio 12 2013 Win64` from the generator dropdown.
 * The trackers are now located in `H:\cf_tracking-master\build\Release`.
 * Execute `DSSTcpp` or `KCFcpp`.
 
-## Ubuntu 14.04 Build
+## Ubuntu 14.04/15.04 Build
 ### Install OpenCV 3.0
 Guide based on http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html:
 * `sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev`
