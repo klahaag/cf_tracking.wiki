@@ -55,7 +55,7 @@ Guide based on http://docs.opencv.org/doc/tutorials/introduction/linux_install/l
 * `mkdir build && cd build`
 * `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ../`
 * `make -j 8`
-* `make install`
+* `sudo make install`
 
 ### Download and and build trackers
 * `cd ~ && mkdir trackers && cd trackers`
