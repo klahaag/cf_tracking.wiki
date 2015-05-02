@@ -64,3 +64,4 @@ Guide based on http://docs.opencv.org/doc/tutorials/introduction/linux_install/l
 * `cd cf_tracking/build`
 * `cmake -DCMAKE_BUILD_TYPE=Release ../`
 * `make -j 8`
+* `cp -r ../sample/* ./`
