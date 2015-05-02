@@ -60,8 +60,7 @@ Guide based on http://docs.opencv.org/doc/tutorials/introduction/linux_install/l
 ### Download and and build trackers
 * `cd ~ && mkdir trackers && cd trackers`
 * `git clone https://github.com/klahaag/cf_tracking.git`
-* `mkdir -p cf_tracking/build`
-* `cd cf_tracking/build`
+* `mkdir -p cf_tracking/build && cd cf_tracking/build`
 * `cmake -DCMAKE_BUILD_TYPE=Release ../`
 * `make -j 8`
 * `cp -r ../sample/* ./`
