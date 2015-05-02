@@ -1,6 +1,6 @@
 # Build Tutorial
 [Windows 7](#windows-7-build)
-[Ubuntu 14.04/15.04]
+[Ubuntu 14.04/15.04](#ubuntu-14041504-build)
 
 ## Windows 7 Build
 Simple steps to run the trackers on Windows 7 using Visual Studio 2013, cmake and OpenCV 3.0. It is assumed that a 64bit Windows is installed. If you use a 32bit Windows, update to 64bit.
