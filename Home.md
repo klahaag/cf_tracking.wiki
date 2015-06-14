@@ -48,7 +48,11 @@ Select `Visual Studio 12 2013 Win64` from the generator dropdown.
 * Open `CfTracking.sln` in Visual Studio.
 * Select `Release` and build.
 * The trackers are now located in `H:\cf_tracking-master\build\Release`.
-* Execute `DSSTcpp` or `KCFcpp`.
+* Copy the contents of `H:\cf_tracking-master\sample` to `H:\cf_tracking-master\build\Release`.
+* `H:\cf_tracking-master\build\Release``should now look like this:
+![](https://dl.dropboxusercontent.com/s/0nhw6z1qdkabasv/execute.png)
+* Execute `KCFcpp_sample_image_sequence_windows.bat` to test `KCFcpp` or `DSSTcpp_sample_image_sequence_windows.bat`to test `DSSTcpp`.
+* Execute `KCFcpp` or `DSSTcpp` without arguments to use your webcam.
 
 ## Ubuntu 14.04/15.04 Build
 ### Install OpenCV 3.0
