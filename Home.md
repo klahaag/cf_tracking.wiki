@@ -54,7 +54,7 @@ Select `Visual Studio 12 2013 Win64` from the generator dropdown.
 * Execute `KCFcpp_sample_image_sequence_windows.bat` to test `KCFcpp` or `DSSTcpp_sample_image_sequence_windows.bat`to test `DSSTcpp`.
 * Execute `KCFcpp` or `DSSTcpp` without arguments to use your webcam.
 
-## Ubuntu 14.04/15.04 Build
+## Xubuntu 14.04/15.04 Build
 ### Install OpenCV 3.0
 Guide based on http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html:
 * `sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev`
