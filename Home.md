@@ -1,7 +1,7 @@
 # Build Tutorial
 [Windows 7](#windows-7-build)
 
-[Ubuntu 14.04/15.04](#ubuntu-14041504-build)
+[Xubuntu 14.04/15.04](#ubuntu-14041504-build)
 
 
 ## Windows 7 Build
